@@ -1,0 +1,1 @@
+python script that calculates the mollwcular weight of proteins
