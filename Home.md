@@ -2,4 +2,4 @@ Welcome to the Friday wiki!
 
 here we explain the basic containing of this receptory
 
-proteincaclc.py
+[proteincalc.py](https://github.com/gatzagataraino/Friday.wiki.git)
